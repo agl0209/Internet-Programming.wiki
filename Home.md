@@ -20,8 +20,11 @@ Access to the internet
 ## Data Used
 ## Purpose of the Development
 # Results
+![Great White Shark Hompage](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Source/Internet%20programming.html)
 # Conclusion
+This was a fun assignment that helped me to understand this platform of communication.
 # Future Work
+For future work i think i will utilise these tools often as they are extremely useful>
 # References
 ![Great White Shark](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Documents/gwshark.jpg)<br>
 [Wikipedia Great White Shark](https://en.wikipedia.org/wiki/Great_white_shark)<br>
