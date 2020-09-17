@@ -24,4 +24,7 @@ Access to the internet
 # Future Work
 # References
 ![Great White Shark](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Documents/gwshark.jpg)<br>
-[Wikipedia Great White Shark](https://en.wikipedia.org/wiki/Great_white_shark)
+[Wikipedia Great White Shark](https://en.wikipedia.org/wiki/Great_white_shark)<br>
+![Font Styles](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Documents/font%20colour%20and%20background%20colour.JPG)<br>
+![Inserting image](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Documents/image%20insert.JPG)<br>
+![Alignment and Italics](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Documents/text%20align%20and%20italics.JPG)
