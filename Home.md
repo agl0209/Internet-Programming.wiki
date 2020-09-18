@@ -18,7 +18,9 @@ A system that supports html5 or above. An internet browser such as chrome or edg
 ## Environmental Requirements 
 Access to the internet
 ## Data Used
+Shark biology and statistics.
 ## Purpose of the Development
+To give people who aren't normally exposed to sharks a small amount of background info on their biology.
 # Results
 ![Great White Shark Hompage](file:///C:/Users/Aaron/Documents/Internet-Programming/Assignment%201/Source/Internet%20programming.html)
 # Conclusion
